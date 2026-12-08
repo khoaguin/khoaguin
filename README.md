@@ -14,5 +14,3 @@ Here are some ideas to get you started:
 -->
 
 Hey there 👋 I'm Khoa. 🔭 Currently I enjoy working on AI safety / security
-
-<img src="https://github-readme-stats.vercel.app/api?username=khoaguin&theme=github_dark&rank_icon=default&include_all_commits=true" alt="khoaguin's GitHub stats" />

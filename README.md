@@ -13,6 +13,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=khoaguin&show_icons=true&locale=en&count_private=true" alt="khoaguin" /></p> -->
-
 Hey there 👋 I'm Khoa. 🔭 Currently I enjoy working on AI safety / security. How about you?
+
+<img src="https://github-readme-stats.vercel.app/api?username=khoaguin&theme=github_dark&rank_icon=default&include_all_commits=true" alt="khoaguin's GitHub stats" />

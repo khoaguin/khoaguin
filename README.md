@@ -14,3 +14,5 @@ Here are some ideas to get you started:
 -->
 
 Hey there 👋 I'm Khoa. 🔭 Currently I enjoy working on AI safety / security
+
+![GitHub stats](./stats.svg)

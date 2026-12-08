@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="230" viewBox="0 0 495 230" role="img" aria-label="Khoa Nguyen&#x27;s GitHub Stats">
+  <title>Khoa Nguyen&#x27;s GitHub Stats</title>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Ubuntu, Helvetica, Arial, sans-serif; }
+    .title { font-size: 18px; font-weight: 600; fill: #58a6ff; }
+    .label { font-size: 14px; fill: #8b949e; }
+    .value { font-size: 14px; font-weight: 700; fill: #f0f6fc; }
+    .grade { font-size: 26px; font-weight: 800; fill: #f0f6fc; }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="229" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="25" y="38" class="title">Khoa Nguyen&#x27;s GitHub Stats</text>
+  <text x="25" y="75" class="label">Total stars (contributed repos)</text>
+  <text x="262" y="75" class="value">20k</text>
+  <text x="25" y="102" class="label">Commits</text>
+  <text x="262" y="102" class="value">7.2k</text>
+  <text x="25" y="129" class="label">Pull requests</text>
+  <text x="262" y="129" class="value">966</text>
+  <text x="25" y="156" class="label">PR reviews</text>
+  <text x="262" y="156" class="value">51</text>
+  <text x="25" y="183" class="label">Issues</text>
+  <text x="262" y="183" class="value">143</text>
+  <text x="25" y="210" class="label">Contributed to</text>
+  <text x="262" y="210" class="value">76</text>
+  <circle cx="410" cy="137" r="44" fill="none" stroke="#30363d" stroke-width="7"/>
+  <circle cx="410" cy="137" r="44" fill="none" stroke="#58a6ff" stroke-width="7" stroke-linecap="round" stroke-dasharray="271.4 276.5" transform="rotate(-90 410 137)"/>
+  <text x="410" y="146" class="grade" text-anchor="middle">A+</text>
+</svg>

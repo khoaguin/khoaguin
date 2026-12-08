@@ -1,0 +1,29 @@
+name: Stats card
+
+on:
+  schedule:
+    - cron: "23 2 * * *" # daily, 09:23 in Ho Chi Minh City
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build stats.svg
+        run: python3 scripts/stats_card.py
+        env:
+          # Optional secret STATS_TOKEN: a personal access token of the profile owner.
+          # With it, private contributions are counted. Without it, the workflow's
+          # own token is used and only public contributions are counted.
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats.svg
+          git diff --cached --quiet || (git commit -m "Update stats card" && git push)
